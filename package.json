@@ -14,7 +14,7 @@
     },
     "dependencies": {
         "@element-plus/icons-vue": "^2.3",
-        "axios": "^1.20",
+        "axios": "^1.21",
         "element-plus": "^2.14",
         "vue": "^3.5"
     }
