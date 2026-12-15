@@ -1,8 +1,8 @@
 # PokerTH Monthly Cup
 
 Laravel 12 + Vue 3 (Element Plus) application for the PokerTH Monthly Cup series.
-It replaces the previous hand-written PHP framework, which is kept under
-`legacy/` for reference until this port is signed off.
+It replaces the previous hand-written PHP framework (`legacy/`, removed in
+December 2026, still available in the git history).
 
 ## Stack
 
