@@ -62,7 +62,7 @@ class RegistrationController extends Controller
         $month = (int) date('n');
 
         $data = $request->validate([
-            'playername' => ['required', 'string', 'max:64'],
+            'playername' => ['required', 'string', 'max:64', 'not_regex:/[<>]/'],
             'fp' => ['nullable', 'string', 'max:64'],
             'fpnew' => ['nullable', 'string', 'max:64'],
         ]);
